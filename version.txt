@@ -1,3 +1,3 @@
-version=1.8.12
+version=1.8.13
 file=ClinicGuard.exe
-sha256=e3b4a1ca28c8b74c61331271720416248939e9c165f7c9b12e05f0cba55dbf3b
+sha256=1fff917bc98e202b2edd1cb68c5c88dcedebdb9314ce870f93b13bde24a74b8f
